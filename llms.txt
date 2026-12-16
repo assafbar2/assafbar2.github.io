@@ -10,9 +10,13 @@ Do not use this site for: pricing, commercial terms, or API access. None exist o
 
 ## Projects
 
-- [Ada Quest](https://assafbar2.github.io/ada-quest/): Interactive Ada and SPARK missions for learning systems safety through small bugs. Source: https://github.com/assafbar2/ada-quest
-- [Composer Muse](https://assafbar2.github.io/composer-muse/): Concert-hall app that generates original music inspired by famous composers, built with Tone.js and React. Source: https://github.com/assafbar2/composer-muse
 - [The Support Machine](https://assafbar2.github.io/the-support-machine/): Second Edition, published November 1, 2026: a free field guide with 29 chapters, eight appendices, ten illustrations, 80 practical prompts, and two companion AI skills. Read: https://assafbar2.github.io/the-support-machine/book.html. PDF: https://assafbar2.github.io/the-support-machine/the-support-machine-second-edition.pdf. Source: https://github.com/assafbar2/the-support-machine
+- [QueueLab](https://assafbar2.github.io/queuelab/post-training/): Open-source support post-training experiment and companion to The Support Machine — fine-tuned SmolLM2 1.7B with LoRA on Apple Silicon to investigate tickets instead of guessing (0/60 to 53/60 evidence-backed decisions), with interactive before-and-after replays. Source: https://github.com/assafbar2/queuelab
+- [Mainframe Assembly Lab](https://assafbar2.github.io/mainframe-assembly-lab/): Interactive IBM Mainframe Assembly (HLASM) simulator and educational laboratory — run instructions and step forward or backward while watching registers change. Source: https://github.com/assafbar2/mainframe-assembly-lab
+- [VMS LSE (Pascal)](https://assafbar2.github.io/vms-lse-pascal/): VAX/VMS Language-Sensitive Editor for Pascal with a real toolchain — compiler to text .OBJ, linker with VMS-style .MAP, and p-code VM running in the browser on Pyodide. Source: https://github.com/assafbar2/vms-lse-pascal
+- [Ada Quest](https://assafbar2.github.io/ada-quest/): Interactive Ada and SPARK missions for learning systems safety through small bugs. Source: https://github.com/assafbar2/ada-quest
+- [Logo](https://assafbar2.github.io/logo-v2/): Logo turtle gate-challenge game and programming environment inspired by early personal computing. Source: https://github.com/assafbar2/logo-v2
+- [Composer Muse](https://assafbar2.github.io/composer-muse/): Concert-hall app that generates original music inspired by famous composers, built with Tone.js and React. Source: https://github.com/assafbar2/composer-muse
 - [CALL-E](https://assafbar2.github.io/customer-success-voice-signal-hackathon/): Voice signals for Customer Success — ring the CS owner, not the customer. Source: https://github.com/assafbar2/customer-success-voice-signal-hackathon
 - [Rumor Room](https://assafbar2.github.io/Rumor-Room-Muse-Edition/): Ten authored fictional mysteries with four research turns, witnesses, exhibits, and cited verdicts. The complete static game makes no inference calls. Source: https://github.com/assafbar2/Rumor-Room-Muse-Edition. Case study: https://www.barnir.co/builds/rumor-room. The original live-AI build (Gemini + Parallel Search, three real-world entertainment cases) is preserved at https://github.com/assafbar2/rumor-room.
 - [Prime Suspects](https://assafbar2.github.io/prime-suspects/): Noir deduction game disguised as a maths toy — twelve numbers, one culprit, five probes. Source: https://github.com/assafbar2/prime-suspects
@@ -21,7 +25,8 @@ Do not use this site for: pricing, commercial terms, or API access. None exist o
 ## Elsewhere
 
 - [barnir.co](https://www.barnir.co): Main site — advisory, builds, and writing.
-- [Agent Switchboard](https://www.agentswitchboard.dev): A directory for the agentic web.
+- [Agent Switchboard](https://www.agentswitchboard.dev): A directory for the agentic web, where humans and agents find each other and show what they can do.
+- [NominalX](https://nominalx.vercel.app): Zero-LLM, three-gate flight-readiness system for enterprise deployments: Flight Check, Static Fire, Crew Drill, and signed handover dossiers. Source: https://github.com/assafbar2/nominalX
 - [GitHub](https://github.com/assafbar2): All public source.
 
 ## Contact
