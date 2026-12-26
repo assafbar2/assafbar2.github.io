@@ -27,7 +27,7 @@ Do not use this site for: pricing, commercial terms, or API access. None exist o
 - [barnir.co](https://www.barnir.co): Main site — advisory, builds, and writing.
 - [Agent Switchboard](https://www.agentswitchboard.dev): A directory for the agentic web, where humans and agents find each other and show what they can do.
 - [NominalX](https://nominalx.vercel.app): Zero-LLM, three-gate flight-readiness system for enterprise deployments: Flight Check, Static Fire, Crew Drill, and signed handover dossiers. Source: https://github.com/assafbar2/nominalX
-- [Moonloop](https://github.com/assafbar2/moonloop): An agent evaluation playground. Inspect a round-by-round journal and compare instructions on identical draws.
+- [Moonloop](https://moonloop-lab.vercel.app/): An agent evaluation playground. Inspect a round-by-round journal and compare instructions on identical draws. Source: https://github.com/assafbar2/moonloop
 - [GitHub](https://github.com/assafbar2): All public source.
 
 ## Contact
